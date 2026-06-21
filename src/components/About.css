@@ -1,0 +1,88 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: start;
+}
+
+.about__card {
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: clamp(1.6rem, 3vw, 2.4rem);
+  position: relative;
+  overflow: hidden;
+}
+
+.about__card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--violet), var(--magenta));
+}
+
+.about__card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--violet);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.about__school {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  color: var(--paper);
+}
+
+.about__address {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--muted-dim);
+}
+
+.about__degree {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  color: var(--paper);
+  opacity: 0.85;
+}
+
+.about__thesis-label,
+.about__coursework-label {
+  margin-top: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-dim);
+}
+
+.about__thesis {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--muted);
+  border-left: 2px solid var(--line-strong);
+  padding-left: 0.9rem;
+}
+
+.about__chips {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 860px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+}

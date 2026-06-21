@@ -1,0 +1,49 @@
+.gradient-rail {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 20px;
+  z-index: 60;
+  pointer-events: none;
+}
+
+.gradient-rail__track {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: var(--rail-w);
+  border-radius: 4px;
+  background: linear-gradient(
+    180deg,
+    var(--violet) 0%,
+    var(--magenta) 36%,
+    var(--coral) 68%,
+    var(--amber) 100%
+  );
+  opacity: 0.55;
+}
+
+.gradient-rail__thumb {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  width: var(--rail-w);
+  height: 64px;
+  margin-top: -32px;
+  border-radius: 4px;
+  background: var(--paper);
+  box-shadow: 0 0 16px 2px rgba(246, 242, 255, 0.55);
+  transition: top 0.05s linear;
+}
+
+@media (max-width: 640px) {
+  .gradient-rail {
+    width: 12px;
+  }
+  .gradient-rail__track,
+  .gradient-rail__thumb {
+    left: 4px;
+  }
+}

@@ -1,0 +1,62 @@
+.contact {
+  text-align: left;
+  padding-bottom: clamp(5rem, 12vw, 8rem);
+}
+
+.contact__heading {
+  font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+  max-width: 18ch;
+  background: linear-gradient(100deg, var(--paper) 30%, var(--amber) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.contact__email {
+  display: inline-block;
+  margin-top: 2rem;
+  font-family: var(--font-mono);
+  font-size: clamp(1.1rem, 2.6vw, 1.5rem);
+  color: var(--paper);
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 0.3rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.contact__email:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.contact__details {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.8rem;
+}
+
+.contact__detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+a.contact__detail:hover {
+  color: var(--paper);
+}
+
+.contact__ramp {
+  margin-top: clamp(3.5rem, 8vw, 5rem);
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--violet) 0%,
+    var(--magenta) 36%,
+    var(--coral) 68%,
+    var(--amber) 100%
+  );
+  opacity: 0.85;
+}
