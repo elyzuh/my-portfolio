@@ -10,7 +10,7 @@ export const profile = {
   email: 'katrinaelyza.ventura@gmail.com',
   phone: '0961 024 2781',
   blurb:
-    "I'm Kat, a 23-year old aspiring full stack developer. I design interfaces and I paint them too. Feel free to explore my portfolio with my best works and skim through my ongoing projects. ",
+    "I'm Kat, a 23-year old aspiring full stack developer. I love to draw, design and build stuff. Feel free to explore my portfolio and skim through my projects and experiences.",
 }
 
 export const education = {
