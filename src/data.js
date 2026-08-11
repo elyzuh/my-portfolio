@@ -109,7 +109,16 @@ export const projects = [
   },
 ]
 
+
 export const certificates = [
+  {
+    id: 'uiux',
+    name: 'Foundations of User Experience (UX) Design',
+    org: 'Google and Coursera',
+    period: 'July 2026',
+    detail:
+      'Covered foundational UX concepts including user-centered design, the UX design process, accessibility, design sprints, user research, ideation, wireframing, and usability testing.',
+  },
   {
     id: 'webdesign',
     name: 'Creative Web Design Certification',

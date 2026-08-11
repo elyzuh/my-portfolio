@@ -19,7 +19,7 @@
 }
 
 .skills__category {
-  font-family: var(--font-mono);
+  font-family: Newsreader, sans-serif;
   font-size: 0.78rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
